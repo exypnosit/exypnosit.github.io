@@ -106,7 +106,9 @@
                         e.preventDefault(); e.stopImmediatePropagation();
                         var f = this, btn = f.querySelector('[type=submit]'); btn.disabled = true; btn.value = 'Sending...';
                         fetch('https://formsubmit.co/ajax/info@exypnosit.com', {method: 'POST', headers: {'Accept': 'application/json'}, body: new FormData(f)})
-                          .then(function (r) { if (!r.ok) throw r; f.style.display = 'none'; document.getElementById('form-done').style.display = 'block';
+                          .then(function (r) { if (!r.ok) throw r; return r.json(); })
+                          .then(function (d) { if (String(d.success) !== 'true') throw d;
+                                               f.style.display = 'none'; document.getElementById('form-done').style.display = 'block';
                                                if (window.gtag) gtag('event', 'generate_lead'); })
                           .catch(function () { btn.disabled = false; btn.value = 'Send enquiry'; document.getElementById('form-fail').style.display = 'block'; });
                     }, true);
