@@ -20,6 +20,8 @@ ICONS = {
     "team": '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.6c2.9.2 5 2.1 5 5.4"/>',
     "mail": '<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 7l8.5 6 8.5-6"/>',
     "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    "calendar": '<rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+    "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>',
 }
 
 
@@ -36,7 +38,7 @@ GA = """    <!-- Google Analytics (G-5HSP2FPER5, exypnosit@gmail.com). Loads onl
     <script src="js/consent.js" defer></script>"""
 
 SCHEMA = """    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"ProfessionalService","name":"Exypnos IT","url":"https://exypnosit.com/",
+    {"@context":"https://schema.org","@type":"ProfessionalService","name":"Exypnos IT","legalName":"Exypnos IT Ltd","foundingDate":"2022","url":"https://exypnosit.com/",
      "email":"info@exypnosit.com","logo":"https://exypnosit.com/images/logo.svg",
      "description":"1st line IT support, desk moves and workspace management, AV installation and enterprise IT consultancy.",
      "areaServed":[{"@type":"City","name":"London"},{"@type":"Country","name":"United Kingdom"},{"@type":"Place","name":"Europe"},{"@type":"Country","name":"Türkiye"},{"@type":"Country","name":"United States"},{"@type":"City","name":"Dubai"}],
@@ -94,6 +96,7 @@ def header(current):
                 <a href="work.html"{cur('work')}>Services</a>
                 <a href="guides.html"{cur('guides')}>Guides</a>
                 <a href="index.html#how">How we work</a>
+                <a href="about.html"{cur('about')}>About</a>
                 <a class="btn btn-tan" href="contact.html"{cur('contact')}>Get a free quote</a>
             </nav>
         </div>
@@ -132,6 +135,7 @@ FOOTER = """
                 <div>
                     <h2>Contact</h2>
                     <ul>
+                        <li><a href="about.html">About us</a></li>
                         <li><a href="mailto:info@exypnosit.com">info@exypnosit.com</a></li>
                         <li><a href="contact.html">Get a free quote</a></li>
                         <li><a href="privacy.html">Privacy notice</a></li>
@@ -139,7 +143,8 @@ FOOTER = """
                     </ul>
                 </div>
             </div>
-            <p class="base"><span>&copy; <span id="yr">2026</span> Exypnos IT</span><span>Exypnos (<i lang="el">Έξυπνος</i>) is Greek for smart.</span></p>
+            <p class="base"><span>&copy; <span id="yr">2026</span> Exypnos IT Ltd</span><span>Exypnos (<i lang="el">Έξυπνος</i>) is Greek for smart.</span></p>
+            <p class="legal">Exypnos IT Ltd is registered in England and Wales, company number 14564114. Registered office: 71&ndash;75 Shelton Street, Covent Garden, London WC2H 9JQ.</p>
         </div>
     </footer>
     <script>
@@ -405,7 +410,7 @@ def privacy():
                 <p class="updated">Last updated 5 December 2026</p>
 
                 <h2 id="who">Who we are</h2>
-                <p>This website is run by Exypnos IT. We decide how the personal information collected here is used. If you have any questions about this notice or your information, email <a href="mailto:info@exypnosit.com">info@exypnosit.com</a>.</p>
+                <p>This website is run by Exypnos IT Ltd, a company registered in England and Wales (number 14564114) with its registered office at 71&ndash;75 Shelton Street, Covent Garden, London WC2H 9JQ. We decide how the personal information collected here is used. If you have any questions about this notice or your information, email <a href="mailto:info@exypnosit.com">info@exypnosit.com</a>.</p>
 
                 <h2 id="enquiries">Enquiries you send us</h2>
                 <p>When you use our contact form or email us, we receive your name, email address, company, phone number (if you give it), the service you're interested in and your message.</p>
@@ -626,6 +631,86 @@ def service_page(sp):
     return page(body, sp["title"], sp["desc"], sp["slug"], "work", schema)
 
 
+CITIES = ["London", "Copenhagen", "Dublin", "Barcelona", "Istanbul", "Dubai", "Nashville", "Boston"]
+
+
+def about():
+    cities = "".join(f"\n                    <li>{c}</li>" for c in CITIES)
+    org = json.dumps({"@context": "https://schema.org", "@type": "AboutPage", "url": "https://exypnosit.com/about.html",
+        "name": "About Exypnos IT",
+        "mainEntity": {"@type": "ProfessionalService", "name": "Exypnos IT", "legalName": "Exypnos IT Ltd",
+            "foundingDate": "2022", "url": "https://exypnosit.com/", "email": "info@exypnosit.com",
+            "logo": "https://exypnosit.com/images/logo.svg",
+            "identifier": {"@type": "PropertyValue", "propertyID": "Companies House number", "value": "14564114"},
+            "description": "London based IT services company with international reach, delivering desk moves, 1st line IT support, AV installation and IT consultancy through a trusted network of vetted, experienced IT and AV freelancers.",
+            "areaServed": [{"@type": "City", "name": c} for c in CITIES]}}, ensure_ascii=False)
+    schema = ('    <script type="application/ld+json">' + org + '</script>\n'
+              '    <script type="application/ld+json">' + breadcrumbs([("About", "about.html")]) + '</script>\n')
+    body = f"""
+    <main id="main">
+        <section class="photo page-head" style="background-image:url('{IMG_DESKS}')">
+            <div class="wrap">
+                <h1>About Exypnos IT</h1>
+                <p>A London based IT services company with international reach, delivering through a trusted network of experienced IT and AV specialists.</p>
+            </div>
+        </section>
+
+        <div class="wrap">
+            <div class="facts facts-about">
+                <div class="fact">{icon('calendar')}<div><h2>Founded in 2022</h2><p>An established limited company, registered in England and Wales.</p></div></div>
+                <div class="fact">{icon('team')}<div><h2>45+ years' experience</h2><p>Combined experience across corporate and commercial IT.</p></div></div>
+                <div class="fact">{icon('globe')}<div><h2>8 cities, 3 continents</h2><p>Projects delivered across Europe, the Middle East and the US.</p></div></div>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="wrap split split-text">
+                <div>
+                    <h2>Who we are</h2>
+                    <p>Exypnos IT is run by a team of industry experts with more than 45 years of combined experience in corporate and commercial IT, from capital builds such as new offices and fit outs to the day to day support that keeps them running.</p>
+                    <p>We're based in London and work wherever our clients need us. Projects range from a single desk to rollouts of 60 workstations.</p>
+                </div>
+                <div>
+                    <h2>How we deliver</h2>
+                    <ul class="ticks">
+                        <li>{icon('check')}<div><h3>A trusted network</h3><p>Every job is assigned to vetted, experienced freelancers from our network of IT and AV specialists.</p></div></li>
+                        <li>{icon('check')}<div><h3>Certified, experienced people</h3><p>Our engineers hold industry standard certifications and bring hands on experience to each project.</p></div></li>
+                        <li>{icon('check')}<div><h3>International reach</h3><p>The network lets us put the right people on site in London and abroad, without you managing separate suppliers.</p></div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-mist">
+            <div class="wrap split split-text">
+                <div>
+                    <h2>One point of contact</h2>
+                    <p>You deal with our support team and the technicians appointed to your project. If you'd rather not coordinate with engineers directly, the support team can handle all communication for you.</p>
+                </div>
+                <div>
+                    <h2>Where we've worked</h2>
+                    <ul class="city-list">{cities}
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="company-box">
+                    <h2>Company details</h2>
+                    <p>Exypnos IT Ltd is registered in England and Wales, company number <a href="https://find-and-update.company-information.service.gov.uk/company/14564114">14564114</a>. Registered office: 71&ndash;75 Shelton Street, Covent Garden, London WC2H 9JQ.</p>
+                    <p>Email <a href="mailto:info@exypnosit.com">info@exypnosit.com</a> or use our <a href="contact.html">contact form</a>.</p>
+                </div>
+            </div>
+        </section>
+{CTA}    </main>
+"""
+    return page(body, "About Exypnos IT | London IT Services with International Reach",
+                "Exypnos IT Ltd is a London based IT services company founded in 2022, delivering desk moves, IT support and AV through a trusted network of vetted, experienced IT and AV freelancers.",
+                "about.html", "about", schema)
+
+
 (SITE / "index.html").write_text(index())
 (SITE / "privacy.html").write_text(privacy())
 (SITE / "work.html").write_text(work())
@@ -635,4 +720,5 @@ for sp in SERVICE_PAGES:
 for g in GUIDES:
     (SITE / g["slug"]).write_text(guide_page(g))
 (SITE / "guides.html").write_text(guides_index())
+(SITE / "about.html").write_text(about())
 print("built")

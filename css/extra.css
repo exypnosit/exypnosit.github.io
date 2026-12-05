@@ -75,3 +75,12 @@
 .guide-card .more { color: var(--tan-deep); font-weight: 600; }
 .guide-card:hover h2 { color: var(--tan-deep); }
 @media (max-width: 900px) { .guide-grid { grid-template-columns: 1fr; } }
+
+/* About page */
+.page-head + .wrap > .facts-about { margin-top: -56px; }
+.city-list { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.city-list li { background: #fff; border-radius: 999px; box-shadow: var(--shadow); padding: 9px 18px; font-weight: 600; }
+.company-box { max-width: 72ch; border-left: 4px solid var(--tan); padding: 4px 0 4px 24px; }
+.company-box h2 { font-size: 1.45rem; }
+.company-box p { color: var(--slate); }
+.site-footer .legal { font-size: 0.85rem; opacity: 0.75; margin: 12px 0 0; }
