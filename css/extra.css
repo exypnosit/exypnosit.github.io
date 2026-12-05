@@ -1,0 +1,29 @@
+/* Exypnos IT: cookie bar, privacy notice and small print */
+/* Cookie consent bar */
+.consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--night); color: #e4e9ee; border-top: 3px solid var(--tan); box-shadow: 0 -8px 24px rgba(0,0,0,.18); padding: 18px 0; font-size: 0.97rem; }
+.consent .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; }
+.consent p { margin: 0; max-width: 70ch; }
+.consent a { color: #fff; }
+.consent-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.consent .btn { padding: 0.7em 1.3em; }
+
+/* Footer link that opens the cookie bar */
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: #e4e9ee; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.linklike:hover { color: #fff; }
+
+/* Small print under the contact form */
+.form-note { font-size: 0.9rem; color: var(--slate); margin: 14px 0 0; }
+
+/* Privacy notice */
+.prose { max-width: 72ch; padding: 64px 0 88px; }
+.prose h2 { font-size: 1.45rem; margin-top: 1.8em; scroll-margin-top: 20px; }
+.prose h2:first-child { margin-top: 0; }
+.prose ul { padding-left: 1.15em; margin: 0 0 1em; }
+.prose li { margin-bottom: 0.4em; }
+.prose li::marker { color: var(--tan-deep); }
+.prose table { border-collapse: collapse; width: 100%; margin: 0 0 1em; font-size: 0.97rem; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+.prose th { font-weight: 600; }
+.prose .updated { color: var(--slate); }
+.btn-text { background: none; border: 0; padding: 0; font: inherit; color: var(--tan-deep); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.btn-text:hover { color: var(--ink); }
