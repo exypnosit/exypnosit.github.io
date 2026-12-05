@@ -17,8 +17,8 @@
     -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Serif:ital,wght@0,500;1,400&amp;display=swap" />
-    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="css/site.css" />
     <link rel="icon" href="https://uploads-ssl.webflow.com/63b9932d15cbc764987d418c/63d682fd3933d1a90c7c50a7_favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="https://uploads-ssl.webflow.com/63b9932d15cbc764987d418c/63d68336456118485c7cb72c_webimage.png" />
 </head>
@@ -27,18 +27,18 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="wrap">
-            <a class="brand" href="/"><img src="/images/logo.svg" alt="Exypnos IT home" width="150" height="57" /></a>
+            <a class="brand" href="index.html"><img src="images/logo.svg" alt="Exypnos IT home" width="150" height="57" /></a>
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
             <nav class="nav" id="nav" aria-label="Main">
-                <a href="/work.html" aria-current="page">Services</a>
-                <a href="/#how">How we work</a>
-                <a class="btn" href="/contact.html">Get a free quote</a>
+                <a href="work.html" aria-current="page">Services</a>
+                <a href="index.html#how">How we work</a>
+                <a class="btn btn-tan" href="contact.html">Get a free quote</a>
             </nav>
         </div>
     </header>
 
     <main id="main">
-        <section class="page-head">
+        <section class="photo page-head" style="background-image:url('https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&w=2000&q=70')">
             <div class="wrap">
                 <h1>Our IT services</h1>
                 <p>Desk moves, 1st line support, AV installation and IT consultancy for businesses in London, across the UK and Europe.</p>
@@ -46,6 +46,7 @@
         </section>
         <div class="wrap">
                 <section class="detail" id="desk-moves">
+                    <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></span>
                     <h2>Desk moves &amp; workspace management</h2>
                     <div>
                         <p class="intro">Growing, restructuring or refreshing your office? We move workstations from a single desk to an entire floor, organised and professional, with minimal disruption to your business.</p>
@@ -55,10 +56,11 @@
                             <li>Disconnection, moving and reconnection of equipment</li>
                             <li>Workplace management to get more from your enterprise technology</li>
                         </ul>
-                        <a class="textlink" href="/contact.html">Ask about a desk move</a>
+                        <a class="btn btn-outline" href="contact.html">Ask about a desk move</a>
                     </div>
                 </section>
                 <section class="detail" id="support">
+                    <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></span>
                     <h2>1st line IT support &amp; ticket management</h2>
                     <div>
                         <p class="intro">Support that integrates with your own IT team to improve coverage, so your employees get help when they need it and your team can focus on bigger work.</p>
@@ -68,10 +70,11 @@
                             <li>Emergency support</li>
                             <li>Ongoing maintenance and monitoring</li>
                         </ul>
-                        <a class="textlink" href="/contact.html">Ask about 1st line support</a>
+                        <a class="btn btn-outline" href="contact.html">Ask about 1st line support</a>
                     </div>
                 </section>
                 <section class="detail" id="av">
+                    <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="1.5"/><path d="M16 10l6-3v10l-6-3"/></svg></span>
                     <h2>AV installation</h2>
                     <div>
                         <p class="intro">End to end audiovisual installation for offices, meeting rooms and collaboration spaces, set up for clear communication and hybrid working.</p>
@@ -81,10 +84,11 @@
                             <li>Video conferencing</li>
                             <li>Room control integrations</li>
                         </ul>
-                        <a class="textlink" href="/contact.html">Ask for an AV quote</a>
+                        <a class="btn btn-outline" href="contact.html">Ask for an AV quote</a>
                     </div>
                 </section>
                 <section class="detail" id="consultancy">
+                    <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V11M11 20V5M16 20v-6"/></svg></span>
                     <h2>Enterprise IT consultancy</h2>
                     <div>
                         <p class="intro">Not sure where to start with improving your IT? We learn how your business works and recommend practical ways to make it more efficient, reliable and secure.</p>
@@ -94,18 +98,16 @@
                             <li>Azure utilisation</li>
                             <li>Recommendations on efficiency, reliability and security</li>
                         </ul>
-                        <a class="textlink" href="/contact.html">Book a free consultation</a>
+                        <a class="btn btn-outline" href="contact.html">Book a free consultation</a>
                     </div>
                 </section>
         </div>
 
-        <section class="cta">
+        <section class="photo cta" style="background-image:url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2000&q=70')">
             <div class="wrap">
-                <div>
-                    <h2>Planning a move, an install or extra support?</h2>
-                    <p>Tell us what you need. We reply to every enquiry within one working day.</p>
-                </div>
-                <a class="btn" href="/contact.html">Get a free quote</a>
+                <h2>Planning a move, an install or extra support?</h2>
+                <p>Tell us what you need. We reply to every enquiry within one working day.</p>
+                <a class="btn btn-tan" href="contact.html">Get a free quote</a>
             </div>
         </section>
     </main>
@@ -114,23 +116,23 @@
         <div class="wrap">
             <div class="cols">
                 <div>
-                    <img class="logo" src="/images/logo.svg" alt="Exypnos IT" width="150" height="57" />
+                    <img class="logo" src="images/logo.svg" alt="Exypnos IT" width="150" height="57" />
                     <p>Desk moves, 1st line IT support, AV installation and IT consultancy for businesses in London, across the UK and Europe.</p>
                 </div>
                 <div>
                     <h2>Services</h2>
                     <ul>
-                        <li><a href="/work.html#desk-moves">Desk moves &amp; workspace management</a></li>
-                        <li><a href="/work.html#support">1st line IT support</a></li>
-                        <li><a href="/work.html#av">AV installation</a></li>
-                        <li><a href="/work.html#consultancy">IT consultancy</a></li>
+                        <li><a href="work.html#desk-moves">Desk moves &amp; workspace management</a></li>
+                        <li><a href="work.html#support">1st line IT support</a></li>
+                        <li><a href="work.html#av">AV installation</a></li>
+                        <li><a href="work.html#consultancy">IT consultancy</a></li>
                     </ul>
                 </div>
                 <div>
                     <h2>Contact</h2>
                     <ul>
                         <li><a href="mailto:info@exypnosit.com">info@exypnosit.com</a></li>
-                        <li><a href="/contact.html">Get a free quote</a></li>
+                        <li><a href="contact.html">Get a free quote</a></li>
                     </ul>
                 </div>
             </div>

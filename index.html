@@ -17,8 +17,8 @@
     -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Serif:ital,wght@0,500;1,400&amp;display=swap" />
-    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="css/site.css" />
     <link rel="icon" href="https://uploads-ssl.webflow.com/63b9932d15cbc764987d418c/63d682fd3933d1a90c7c50a7_favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="https://uploads-ssl.webflow.com/63b9932d15cbc764987d418c/63d68336456118485c7cb72c_webimage.png" />
     <script type="application/ld+json">
@@ -34,36 +34,36 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="wrap">
-            <a class="brand" href="/"><img src="/images/logo.svg" alt="Exypnos IT home" width="150" height="57" /></a>
+            <a class="brand" href="index.html"><img src="images/logo.svg" alt="Exypnos IT home" width="150" height="57" /></a>
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
             <nav class="nav" id="nav" aria-label="Main">
-                <a href="/work.html">Services</a>
-                <a href="/#how">How we work</a>
-                <a class="btn" href="/contact.html">Get a free quote</a>
+                <a href="work.html">Services</a>
+                <a href="index.html#how">How we work</a>
+                <a class="btn btn-tan" href="contact.html">Get a free quote</a>
             </nav>
         </div>
     </header>
 
     <main id="main">
-        <section class="hero">
+        <section class="photo hero" style="background-image:url('https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&w=2000&q=70')">
             <div class="wrap">
-                <div>
-                    <p class="kicker">IT services for businesses in London, across the UK and Europe</p>
-                    <h1>Office moves, IT support and AV, handled properly</h1>
-                    <p class="lede">We move desks and whole floors, install meeting room AV and provide out of hours 1st line support, planned so the working day carries on as normal.</p>
-                    <div class="actions">
-                        <a class="btn" href="/contact.html">Get a free quote</a>
-                        <a class="textlink" href="/work.html">See our services</a>
-                    </div>
+                <p class="kicker">IT services across London, the UK and Europe</p>
+                <h1>Office moves, IT support and AV, handled properly</h1>
+                <p class="lede">We move desks and whole floors, install meeting room AV and provide out of hours 1st line support, planned so the working day carries on as normal.</p>
+                <div class="actions">
+                    <a class="btn btn-tan" href="contact.html">Get a free quote</a>
+                    <a class="btn btn-ghost" href="work.html">Our services</a>
                 </div>
             </div>
         </section>
 
-        <div class="wrap"><div class="facts">
-            <div><h3>Out of hours cover</h3><p>1st line support for when your own team is offline.</p></div>
-            <div><h3>Works with your IT team</h3><p>We fit around your people, tools and ticketing.</p></div>
-            <div><h3>Quick to respond</h3><p>Every enquiry gets a reply within one working day.</p></div>
-        </div></div>
+        <div class="wrap">
+            <div class="facts">
+                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Out of hours cover</h3><p>1st line support for when your own team is offline.</p></div></div>
+                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.6c2.9.2 5 2.1 5 5.4"/></svg></span><div><h3>Works with your IT team</h3><p>We fit around your people, tools and ticketing.</p></div></div>
+                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><div><h3>Quick to respond</h3><p>Every enquiry gets a reply within one working day.</p></div></div>
+            </div>
+        </div>
 
         <section class="section">
             <div class="wrap">
@@ -71,55 +71,51 @@
                     <h2>What we do</h2>
                     <p>Four services from one team, so the people who move your desks also understand the systems on them.</p>
                 </div>
-                <div class="services">
-                    <div class="service">
+                <div class="cards">
+                    <div class="card">
+                        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></span>
                         <h3>Desk moves &amp; workspace management</h3>
                         <p>From a single workstation to an entire floor, planned so the working day carries on as normal.</p>
-                        <a class="textlink" href="/work.html#desk-moves">More about desk moves</a>
+                        <a class="btn btn-outline" href="work.html#desk-moves">Find out more</a>
                     </div>
-                    <div class="service">
-                        <h3>1st line IT support &amp; ticket management</h3>
-                        <p>Help desk cover that plugs into your existing IT team, including out of hours support so issues are picked up when they happen.</p>
-                        <a class="textlink" href="/work.html#support">More about 1st line support</a>
+                    <div class="card">
+                        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></span>
+                        <h3>1st line IT support</h3>
+                        <p>Help desk cover that plugs into your existing IT team, including out of hours support.</p>
+                        <a class="btn btn-outline" href="work.html#support">Find out more</a>
                     </div>
-                    <div class="service">
+                    <div class="card">
+                        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="1.5"/><path d="M16 10l6-3v10l-6-3"/></svg></span>
                         <h3>AV installation</h3>
-                        <p>Displays, audio, video conferencing and room control for offices, meeting rooms and collaboration spaces.</p>
-                        <a class="textlink" href="/work.html#av">More about AV installation</a>
+                        <p>Displays, audio, video conferencing and room control for offices and meeting rooms.</p>
+                        <a class="btn btn-outline" href="work.html#av">Find out more</a>
                     </div>
-                    <div class="service">
+                    <div class="card">
+                        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V11M11 20V5M16 20v-6"/></svg></span>
                         <h3>Enterprise IT consultancy</h3>
-                        <p>Practical advice on system design and implementation, network optimisation and getting more from Azure.</p>
-                        <a class="textlink" href="/work.html#consultancy">More about consultancy</a>
+                        <p>Practical advice on system design, network optimisation and getting more from Azure.</p>
+                        <a class="btn btn-outline" href="work.html#consultancy">Find out more</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="section section-night">
-            <div class="wrap">
-                <div class="section-head">
+        <section class="section section-mist">
+            <div class="wrap split">
+                <img src="https://images.unsplash.com/photo-1676275774895-7fbba85dce94?auto=format&fit=crop&w=1100&h=1000&q=70" alt="A team on a video call in a meeting room with a wall-mounted screen" loading="lazy" width="1100" height="1000" />
+                <div>
                     <h2>Why businesses use us</h2>
-                    <p>We work in enterprise environments, so we plan carefully and leave things working.</p>
-                </div>
-                <div class="reasons">
-                    <div>
-                        <h3>Minimal disruption</h3>
-                        <p>Moves and installs are planned around your working hours, so your team arrives to desks and rooms that work.</p>
-                    </div>
-                    <div>
-                        <h3>Part of your team</h3>
-                        <p>We work with your own IT team and ticketing rather than replacing it, extending your cover without extra headcount.</p>
-                    </div>
-                    <div>
-                        <h3>Enterprise background</h3>
-                        <p>Our experience is in enterprise IT: end user support, networks, Azure and meeting room AV.</p>
-                    </div>
+                    <p class="intro">We work in enterprise environments, so we plan carefully and leave things working.</p>
+                    <ul class="ticks">
+                        <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Minimal disruption</h3><p>Moves and installs are planned around your working hours, so your team arrives to desks and rooms that work.</p></div></li>
+                        <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Part of your team</h3><p>We work with your own IT team and ticketing rather than replacing it, extending your cover without extra headcount.</p></div></li>
+                        <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Enterprise background</h3><p>Our experience is in enterprise IT: end user support, networks, Azure and meeting room AV.</p></div></li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <section class="section section-mist" id="how">
+        <section class="section" id="how">
             <div class="wrap">
                 <div class="section-head">
                     <h2>How a project runs</h2>
@@ -134,13 +130,11 @@
             </div>
         </section>
 
-        <section class="cta">
+        <section class="photo cta" style="background-image:url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2000&q=70')">
             <div class="wrap">
-                <div>
-                    <h2>Planning a move, an install or extra support?</h2>
-                    <p>Tell us what you need. We reply to every enquiry within one working day.</p>
-                </div>
-                <a class="btn" href="/contact.html">Get a free quote</a>
+                <h2>Planning a move, an install or extra support?</h2>
+                <p>Tell us what you need. We reply to every enquiry within one working day.</p>
+                <a class="btn btn-tan" href="contact.html">Get a free quote</a>
             </div>
         </section>
     </main>
@@ -149,23 +143,23 @@
         <div class="wrap">
             <div class="cols">
                 <div>
-                    <img class="logo" src="/images/logo.svg" alt="Exypnos IT" width="150" height="57" />
+                    <img class="logo" src="images/logo.svg" alt="Exypnos IT" width="150" height="57" />
                     <p>Desk moves, 1st line IT support, AV installation and IT consultancy for businesses in London, across the UK and Europe.</p>
                 </div>
                 <div>
                     <h2>Services</h2>
                     <ul>
-                        <li><a href="/work.html#desk-moves">Desk moves &amp; workspace management</a></li>
-                        <li><a href="/work.html#support">1st line IT support</a></li>
-                        <li><a href="/work.html#av">AV installation</a></li>
-                        <li><a href="/work.html#consultancy">IT consultancy</a></li>
+                        <li><a href="work.html#desk-moves">Desk moves &amp; workspace management</a></li>
+                        <li><a href="work.html#support">1st line IT support</a></li>
+                        <li><a href="work.html#av">AV installation</a></li>
+                        <li><a href="work.html#consultancy">IT consultancy</a></li>
                     </ul>
                 </div>
                 <div>
                     <h2>Contact</h2>
                     <ul>
                         <li><a href="mailto:info@exypnosit.com">info@exypnosit.com</a></li>
-                        <li><a href="/contact.html">Get a free quote</a></li>
+                        <li><a href="contact.html">Get a free quote</a></li>
                     </ul>
                 </div>
             </div>
