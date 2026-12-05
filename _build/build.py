@@ -94,8 +94,6 @@ def header(current):
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
             <nav class="nav" id="nav" aria-label="Main">
                 <a href="work.html"{cur('work')}>Services</a>
-                <a href="guides.html"{cur('guides')}>Guides</a>
-                <a href="index.html#how">How we work</a>
                 <a href="about.html"{cur('about')}>About</a>
                 <a class="btn btn-tan" href="contact.html"{cur('contact')}>Get a free quote</a>
             </nav>
