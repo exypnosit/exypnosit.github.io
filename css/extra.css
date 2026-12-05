@@ -46,3 +46,32 @@
 .related-link:hover { color: var(--tan-deep); box-shadow: 0 0 0 2px var(--tan), var(--shadow); }
 .detail-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 @media (max-width: 900px) { .related-grid { grid-template-columns: 1fr; } }
+
+/* Photo bands use a real image (faster to load than a CSS background) */
+.photo-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.photo::before { z-index: 1; }
+.photo > .wrap { z-index: 2; }
+
+/* Homepage key facts use h2 for heading order, styled as before */
+.fact h2 { font-size: 1.08rem; font-weight: 600; letter-spacing: -0.005em; margin-bottom: 0.25em; }
+
+/* Guides */
+.page-head-slim { padding: 64px 0; }
+.page-head-slim h1 { max-width: 26ch; font-size: clamp(2rem, 4vw, 3rem); }
+.guide-link { font-weight: 600; color: var(--ink); }
+.guide { padding-top: 48px; }
+.guide .answer { background: var(--tan-tint); border-left: 4px solid var(--tan); border-radius: 4px; padding: 22px 24px; margin: 8px 0 8px; }
+.guide .answer h2 { margin: 0 0 0.4em; font-size: 1.15rem; }
+.guide .answer p { margin: 0; font-size: 1.08rem; }
+.guide .faq { margin-bottom: 1em; }
+.guide-cta { background: var(--night); color: #e4e9ee; border-radius: var(--radius); padding: 28px; margin: 2.4em 0 0.6em; }
+.guide-cta h2 { color: #fff; margin-top: 0 !important; }
+.guide-cta a:not(.btn) { color: #fff; }
+.more-guides li::marker { color: var(--tan-deep); }
+.guide-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.guide-card { display: flex; flex-direction: column; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); border-top: 4px solid var(--tan); padding: 28px; color: var(--ink); text-decoration: none; }
+.guide-card h2 { font-size: 1.3rem; }
+.guide-card p { color: var(--slate); flex: 1; }
+.guide-card .more { color: var(--tan-deep); font-weight: 600; }
+.guide-card:hover h2 { color: var(--tan-deep); }
+@media (max-width: 900px) { .guide-grid { grid-template-columns: 1fr; } }
