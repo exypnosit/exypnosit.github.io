@@ -11,6 +11,12 @@
     <meta property="og:title" content="Exypnos IT | IT Support, Desk Moves & AV | London, UK & International" />
     <meta property="og:description" content="Exypnos IT provides out of hours 1st line IT support, desk moves, AV installation and IT consultancy for businesses in London, the UK, Europe, Türkiye, the US and Dubai. Get a free quote." />
     <meta property="og:url" content="https://exypnosit.com/" />
+    <meta property="og:site_name" content="Exypnos IT" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&w=1200&h=630&q=70" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="An office with rows of desks and screens" />
+    <meta name="twitter:card" content="summary_large_image" />
     <!-- Google Analytics (G-5HSP2FPER5, exypnosit@gmail.com). Loads only after consent: see js/consent.js -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -20,7 +26,8 @@
     <script src="js/consent.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" /></noscript>
     <link rel="stylesheet" href="css/site.css" />
     <link rel="stylesheet" href="css/extra.css" />
     <link rel="icon" href="images/favicon.png" type="image/png" />
@@ -42,6 +49,7 @@
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
             <nav class="nav" id="nav" aria-label="Main">
                 <a href="work.html">Services</a>
+                <a href="guides.html">Guides</a>
                 <a href="index.html#how">How we work</a>
                 <a class="btn btn-tan" href="contact.html">Get a free quote</a>
             </nav>
@@ -49,7 +57,8 @@
     </header>
 
     <main id="main">
-        <section class="photo hero" style="background-image:url('https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&w=2000&q=70')">
+        <section class="photo hero">
+            <img class="photo-bg" src="https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=1600" srcset="https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=1024 1024w, https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=1600 1600w, https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=2000 2000w" sizes="100vw" alt="" fetchpriority="high" />
             <div class="wrap">
                 <p class="kicker">IT services across London, the UK, Europe, Türkiye, the US and Dubai</p>
                 <h1>Office moves, IT support and AV, handled properly</h1>
@@ -63,9 +72,9 @@
 
         <div class="wrap">
             <div class="facts">
-                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Out of hours cover</h3><p>1st line support for when your own team is offline.</p></div></div>
-                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.6c2.9.2 5 2.1 5 5.4"/></svg></span><div><h3>Works with your IT team</h3><p>We fit around your people, tools and ticketing.</p></div></div>
-                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><div><h3>Quick to respond</h3><p>Every enquiry gets a reply within one working day.</p></div></div>
+                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h2>Out of hours cover</h2><p>1st line support for when your own team is offline.</p></div></div>
+                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.6c2.9.2 5 2.1 5 5.4"/></svg></span><div><h2>Works with your IT team</h2><p>We fit around your people, tools and ticketing.</p></div></div>
+                <div class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><div><h2>Quick to respond</h2><p>Every enquiry gets a reply within one working day.</p></div></div>
             </div>
         </div>
 
@@ -134,7 +143,8 @@
             </div>
         </section>
 
-        <section class="photo cta" style="background-image:url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2000&q=70')">
+        <section class="photo cta">
+            <img class="photo-bg" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=70&w=1600" srcset="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=70&w=1024 1024w, https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=70&w=1600 1600w, https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=70&w=2000 2000w" sizes="100vw" alt="" loading="lazy" decoding="async" />
             <div class="wrap">
                 <h2>Planning a move, an install or extra support?</h2>
                 <p>Tell us what you need. We reply to every enquiry within one working day.</p>
@@ -157,6 +167,7 @@
                         <li><a href="it-support.html">1st line IT support</a></li>
                         <li><a href="av-installation.html">AV installation</a></li>
                         <li><a href="it-consultancy.html">IT consultancy</a></li>
+                        <li><a href="guides.html">Guides and advice</a></li>
                     </ul>
                 </div>
                 <div>
