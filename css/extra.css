@@ -27,3 +27,22 @@
 .prose .updated { color: var(--slate); }
 .btn-text { background: none; border: 0; padding: 0; font: inherit; color: var(--tan-deep); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .btn-text:hover { color: var(--ink); }
+
+/* Service pages */
+.crumbs { margin: 0 0 12px; font-weight: 600; }
+.crumbs a { color: var(--tan); text-decoration: none; }
+.crumbs a:hover { color: #fff; text-decoration: underline; }
+.page-head .actions { margin-top: 28px; }
+.split-text { align-items: start; }
+.split-text p { color: var(--slate); font-size: 1.08rem; }
+.faq-wrap { max-width: 860px; }
+.faq { border-top: 1px solid var(--rule); }
+.faq-item { padding: 22px 0; border-bottom: 1px solid var(--rule); }
+.faq-item h3 { font-size: 1.12rem; margin-bottom: 0.35em; }
+.faq-item p { color: var(--slate); margin: 0; }
+.related h2 { font-size: 1.5rem; margin-bottom: 24px; }
+.related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.related-link { display: flex; align-items: center; gap: 16px; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 22px; color: var(--ink); font-weight: 600; text-decoration: none; }
+.related-link:hover { color: var(--tan-deep); box-shadow: 0 0 0 2px var(--tan), var(--shadow); }
+.detail-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+@media (max-width: 900px) { .related-grid { grid-template-columns: 1fr; } }
