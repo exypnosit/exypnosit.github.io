@@ -55,7 +55,11 @@
       set(choice);
       hide();
       if (choice === 'granted') { loadGA(); }
-      else { clearGA(); if (before === 'granted' && loaded) location.reload(); }
+      else {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        clearGA();
+        if (before === 'granted' && loaded) location.reload();
+      }
     });
     document.body.appendChild(bar);
   }
@@ -63,7 +67,8 @@
   function init() {
     var c = get();
     if (c === 'granted') loadGA();
-    else if (c !== 'denied') show();
+    else if (c === 'denied') clearGA();
+    else show();
     document.querySelectorAll('[data-cookie-settings]').forEach(function (b) {
       b.addEventListener('click', function () { show(); var f = bar && bar.querySelector('button'); if (f) f.focus(); });
     });
