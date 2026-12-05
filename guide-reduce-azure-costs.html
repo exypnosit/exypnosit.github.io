@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to Reduce Your Azure Costs: Practical Steps | Exypnos IT</title>
+    <meta name="description" content="Practical ways to reduce Microsoft Azure costs: Azure Advisor, right sizing, shutting down idle resources, reservations, savings plans, Azure Hybrid Benefit and budgets." />
+    <link rel="canonical" href="https://exypnosit.com/guide-reduce-azure-costs.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="How to Reduce Your Azure Costs: Practical Steps | Exypnos IT" />
+    <meta property="og:description" content="Practical ways to reduce Microsoft Azure costs: Azure Advisor, right sizing, shutting down idle resources, reservations, savings plans, Azure Hybrid Benefit and budgets." />
+    <meta property="og:url" content="https://exypnosit.com/guide-reduce-azure-costs.html" />
+    <meta property="og:site_name" content="Exypnos IT" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&w=1200&h=630&q=70" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="An office with rows of desks and screens" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Google Analytics (G-5HSP2FPER5, exypnosit@gmail.com). Loads only after consent: see js/consent.js -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
+    </script>
+    <script src="js/consent.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" /></noscript>
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/extra.css" />
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="images/webimage.png" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How can a business reduce its Azure costs?", "description": "Practical ways to reduce Microsoft Azure costs: Azure Advisor, right sizing, shutting down idle resources, reservations, savings plans, Azure Hybrid Benefit and budgets.", "url": "https://exypnosit.com/guide-reduce-azure-costs.html", "mainEntityOfPage": "https://exypnosit.com/guide-reduce-azure-costs.html", "image": "https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&w=1200&h=630&q=70", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "Exypnos IT", "url": "https://exypnosit.com/"}, "publisher": {"@type": "Organization", "name": "Exypnos IT", "url": "https://exypnosit.com/", "logo": {"@type": "ImageObject", "url": "https://exypnosit.com/images/logo.svg"}}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What's the difference between a reservation and a savings plan?", "acceptedAnswer": {"@type": "Answer", "text": "A reservation commits to specific resources in a specific region and suits steady workloads. A savings plan commits to an hourly spend and applies more flexibly across eligible compute services."}}, {"@type": "Question", "name": "Where should we start if our Azure bill is too high?", "acceptedAnswer": {"@type": "Answer", "text": "Start with Azure Advisor's cost recommendations and remove anything unused. That often finds quick savings before you consider longer commitments."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://exypnosit.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://exypnosit.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Practical ways to cut Azure spend", "item": "https://exypnosit.com/guide-reduce-azure-costs.html"}]}</script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html"><img src="images/logo.svg" alt="Exypnos IT home" width="150" height="57" /></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+            <nav class="nav" id="nav" aria-label="Main">
+                <a href="work.html">Services</a>
+                <a href="guides.html" aria-current="page">Guides</a>
+                <a href="index.html#how">How we work</a>
+                <a class="btn btn-tan" href="contact.html">Get a free quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="photo page-head page-head-slim">
+            <img class="photo-bg" src="https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=1600" srcset="https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=1024 1024w, https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=1600 1600w, https://images.unsplash.com/photo-1782406747294-10dd7e3bec06?auto=format&fit=crop&q=70&w=2000 2000w" sizes="100vw" alt="" fetchpriority="high" />
+            <div class="wrap">
+                <p class="crumbs"><a href="guides.html">Guides</a></p>
+                <h1>How can a business reduce its Azure costs?</h1>
+            </div>
+        </section>
+        <div class="wrap">
+            <article class="prose guide">
+                <p class="updated">Updated <time datetime="2026-12-05">5 December 2026</time> by Exypnos IT</p>
+                <div class="answer">
+                    <h2>The short answer</h2>
+                    <p>Start with Azure Advisor's cost recommendations, then remove or resize resources you don't need, switch off development and test machines when they're not in use, commit to reservations or a savings plan for steady workloads, use Azure Hybrid Benefit if you have eligible licences, and set budgets and alerts so costs don't creep back up.</p>
+                </div>
+                <h2>1. Start with Azure Advisor</h2>
+                <p>Azure Advisor reviews your usage and recommends savings, such as underused virtual machines and opportunities to buy reservations or a savings plan. Its cost optimisation workbook brings these recommendations together in one place. It's free and the quickest place to start.</p>
+                <h2>2. Remove and resize what you don't need</h2>
+                <ul>
+                    <li>Delete resources left behind by old projects, such as unattached disks, unused public IP addresses and old snapshots.</li>
+                    <li>Resize virtual machines that consistently use only a small share of their capacity.</li>
+                    <li>Move data that's rarely accessed to cheaper storage tiers.</li>
+                </ul>
+                <h2>3. Switch things off when they're not used</h2>
+                <p>Development and test machines often run around the clock but are only used during working hours. Scheduling them to stop overnight and at weekends can cut their running costs significantly.</p>
+                <h2>4. Commit where usage is steady</h2>
+                <p><strong>Azure Reservations</strong> give the biggest discount for stable, predictable workloads running on specific resources in a specific region. An <strong>Azure savings plan for compute</strong> is a commitment to an hourly spend over one or three years, and suits workloads that change over time. Both are worth considering once you understand your baseline usage.</p>
+                <h2>5. Use the licences you already own</h2>
+                <p>If you have Windows Server or SQL Server licences with Software Assurance, <strong>Azure Hybrid Benefit</strong> lets you use them in Azure to reduce what you pay for those workloads.</p>
+                <h2>6. Keep costs visible</h2>
+                <p>Use Microsoft Cost Management to set budgets and alerts, and tag resources by team or project so you can see who is spending what. Reviewing costs monthly stops them drifting back up.</p>
+
+                <h2>Common questions</h2>
+                <div class="faq">
+                    <div class="faq-item"><h3>What's the difference between a reservation and a savings plan?</h3><p>A reservation commits to specific resources in a specific region and suits steady workloads. A savings plan commits to an hourly spend and applies more flexibly across eligible compute services.</p></div>
+                    <div class="faq-item"><h3>Where should we start if our Azure bill is too high?</h3><p>Start with Azure Advisor's cost recommendations and remove anything unused. That often finds quick savings before you consider longer commitments.</p></div>
+                </div>
+
+                <div class="guide-cta">
+                    <h2>Need help with this?</h2>
+                    <p>We provide <a href="it-consultancy.html">Azure and IT consultancy</a> for businesses in London, the UK, Europe, Türkiye, the US and Dubai.</p>
+                    <a class="btn btn-tan" href="contact.html">Get a free quote</a>
+                </div>
+
+                <h2>More guides</h2>
+                <ul class="more-guides">
+                    <li><a href="guide-office-move-it-checklist.html">How do you move office desks without IT downtime?</a></li>
+                    <li><a href="guide-meeting-room-av.html">What AV equipment does a meeting room need?</a></li>
+                    <li><a href="guide-first-line-it-support.html">What is 1st line IT support?</a></li>
+                    <li><a href="guide-out-of-hours-it-support.html">When does a business need out of hours IT support?</a></li>
+                </ul>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="cols">
+                <div>
+                    <img class="logo" src="images/logo.svg" alt="Exypnos IT" width="150" height="57" />
+                    <p>Desk moves, 1st line IT support, AV installation and IT consultancy for businesses in London, the UK, Europe, Türkiye, the US and Dubai.</p>
+                </div>
+                <div>
+                    <h2>Services</h2>
+                    <ul>
+                        <li><a href="desk-moves.html">Desk moves &amp; workspace management</a></li>
+                        <li><a href="it-support.html">1st line IT support</a></li>
+                        <li><a href="av-installation.html">AV installation</a></li>
+                        <li><a href="it-consultancy.html">IT consultancy</a></li>
+                        <li><a href="guides.html">Guides and advice</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <ul>
+                        <li><a href="mailto:info@exypnosit.com">info@exypnosit.com</a></li>
+                        <li><a href="contact.html">Get a free quote</a></li>
+                        <li><a href="privacy.html">Privacy notice</a></li>
+                        <li><button type="button" class="linklike" data-cookie-settings>Cookie settings</button></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="base"><span>&copy; <span id="yr">2026</span> Exypnos IT</span><span>Exypnos (<i lang="el">Έξυπνος</i>) is Greek for smart.</span></p>
+        </div>
+    </footer>
+    <script>
+    (function () {
+        var t = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
+        t.addEventListener('click', function () {
+            var open = n.classList.toggle('open');
+            t.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.getElementById('yr').textContent = new Date().getFullYear();
+    })();
+    </script>
+</body>
+
+</html>
